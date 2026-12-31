@@ -57,6 +57,7 @@ class EmployeeDepartment{
 
     public Collection<String> getDepartments(){
         return departments.values();
+        
     }
 
     public int totalEmployees(){
